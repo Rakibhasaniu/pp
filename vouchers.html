@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shamjan Group - Gift Vouchers</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: '#D4AF37',
+                        darkGold: '#B8941F',
+                        darkTeal: '#1a2f2f',
+                        lightTeal: '#2a4040',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-darkTeal text-white">
+    <!-- Header -->
+    <header class="bg-black/90 backdrop-blur-sm fixed w-full z-50 border-b border-gray-800">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between py-4">
+                <div class="text-gold text-2xl font-bold">SHAMJAN</div>
+                
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-white hover:text-gold transition-colors">Home</a>
+                    <a href="#" class="text-white hover:text-gold transition-colors">About Us</a>
+                    <a href="#" class="text-white hover:text-gold transition-colors">Our Restaurants</a>
+                    <a href="wedding.html" class="text-white hover:text-gold transition-colors">Weddings & Events</a>
+                    <a href="gift-vouchers.html" class="text-gold font-semibold">Gift Vouchers</a>
+                    <a href="contact.html" class="text-white hover:text-gold transition-colors">Contact</a>
+                </nav>
+                
+                <!-- Desktop Buttons -->
+                <div class="hidden md:flex space-x-4">
+                    <button class="bg-gold text-black px-4 py-2 rounded hover:bg-darkGold transition-colors">Order Online</button>
+                    <button class="border border-gold text-gold px-4 py-2 rounded hover:bg-gold hover:text-black transition-colors">Book Now</button>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden text-white focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+            
+            <!-- Mobile Navigation Menu -->
+            <div id="mobile-menu" class="md:hidden hidden bg-black/95 backdrop-blur-sm border-t border-gray-800">
+                <div class="px-4 py-4 space-y-4">
+                    <a href="index.html" class="block text-white hover:text-gold transition-colors py-2">Home</a>
+                    <a href="#" class="block text-white hover:text-gold transition-colors py-2">About Us</a>
+                    <a href="#" class="block text-white hover:text-gold transition-colors py-2">Our Restaurants</a>
+                    <a href="wedding.html" class="block text-white hover:text-gold transition-colors py-2">Weddings & Events</a>
+                    <a href="gift-vouchers.html" class="block text-gold font-semibold py-2">Gift Vouchers</a>
+                    <a href="contact.html" class="block text-white hover:text-gold transition-colors py-2">Contact</a>
+                    <div class="space-y-2 pt-4 border-t border-gray-700">
+                        <button class="w-full bg-gold text-black py-2 rounded hover:bg-darkGold transition-colors">Order Online</button>
+                        <button class="w-full border border-gold text-gold py-2 rounded hover:bg-gold hover:text-black transition-colors">Book Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="pt-20">
+        <!-- Gift Voucher Hero Section -->
+        <section class="py-20">
+            <div class="container mx-auto px-4">
+                <!-- Decorative Gift Voucher Card -->
+                <div class="max-w-4xl mx-auto mb-16">
+                    <div class="relative bg-gradient-to-r from-darkTeal to-lightTeal p-8 rounded-lg border-4 border-gold shadow-2xl">
+                        <!-- Decorative Corners -->
+                        <div class="absolute top-4 left-4">
+                            <svg class="w-8 h-8 text-gold" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                            </svg>
+                        </div>
+                        <div class="absolute top-4 right-4">
+                            <svg class="w-8 h-8 text-gold" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                            </svg>
+                        </div>
+                        <div class="absolute bottom-4 left-4">
+                            <svg class="w-8 h-8 text-gold" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                            </svg>
+                        </div>
+                        <div class="absolute bottom-4 right-4">
+                            <svg class="w-8 h-8 text-gold" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                            </svg>
+                        </div>
+
+                        <!-- Ribbon -->
+                        <div class="absolute top-0 right-8 transform -translate-y-2">
+                            <div class="bg-gold px-6 py-2 rounded-b-lg shadow-lg">
+                                <div class="w-12 h-12 bg-gold rounded-full flex items-center justify-center mx-auto mb-2">
+                                    <span class="text-black font-bold text-lg">S</span>
+                                </div>
+                                <div class="text-center">
+                                    <div class="bg-gold text-black px-4 py-2 rounded-full font-bold text-sm">
+                                        SHAMJAN
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="text-center pt-8">
+                            <h1 class="text-4xl md:text-5xl font-bold text-gold mb-4">Gift Vouchers | Up to £500</h1>
+                            <div class="max-w-2xl mx-auto text-gray-300 leading-relaxed space-y-4">
+                                <p>Treat someone special to a gift for Shamjan Restaurant. Our gift vouchers make an ideal present for every kind of celebration including birthdays, Christmas and anniversaries. Simply choose your gift, personalise and buy securely online today. Gift vouchers are sent either by Royal Mail first class post in an attractive wallet or instantly by email. Postal vouchers ordered before 2 pm are sent out on the same day of purchase (Monday – Friday).</p>
+                                <p class="text-sm">Please contact us if you require any further assistance.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gift Voucher Options -->
+                <div class="bg-white rounded-lg shadow-2xl p-8 max-w-6xl mx-auto">
+                    <div class="grid md:grid-cols-3 gap-8">
+                        <!-- Details Section -->
+                        <div class="bg-gray-50 p-6 rounded-lg">
+                            <button id="detailsBtn" class="w-full text-left bg-gray-200 hover:bg-gray-300 p-4 rounded-lg transition-colors">
+                                <div class="flex items-center justify-between">
+                                    <span class="font-semibold text-gray-800">DETAILS</span>
+                                    <svg id="detailsIcon" class="w-5 h-5 text-gray-600 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                    </svg>
+                                </div>
+                            </button>
+                            
+                            <div id="detailsContent" class="hidden mt-4 p-4 bg-white rounded-lg text-gray-700 text-sm leading-relaxed">
+                                <p class="mb-3">Luxuriate at a Shamjan restaurant near you.</p>
+                                <p class="mb-3">Enjoy exceptional food, a delicate blend of authentic Italian flavours brought together into beautifully presented dishes.</p>
+                                <p class="mb-3">This voucher may be used in full or part payment for services offered at Shamjan Bromley, Shamjan Welling or Shamjan Westerham.</p>
+                                <p class="mb-3">Booking recommended. Please advise of any special dietary requirements when you book.</p>
+                                <p>Kindly bring a printed copy of this voucher with you when you visit.</p>
+                            </div>
+
+                            <!-- Price Dropdown -->
+                            <div class="mt-6">
+                                <button id="priceBtn" class="w-full text-left bg-gray-200 hover:bg-gray-300 p-4 rounded-lg transition-colors">
+                                    <div class="flex items-center justify-between">
+                                        <span class="font-semibold text-gray-800">CHOOSE</span>
+                                        <svg id="priceIcon" class="w-5 h-5 text-gray-600 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                        </svg>
+                                    </div>
+                                </button>
+                                
+                                <div id="priceDropdown" class="hidden mt-4 bg-white rounded-lg border shadow-lg">
+                                    <div class="p-2">
+                                        <button class="price-option w-full text-left p-3 hover:bg-gray-100 rounded" data-price="10">£10</button>
+                                        <button class="price-option w-full text-left p-3 hover:bg-gray-100 rounded" data-price="20">£20</button>
+                                        <button class="price-option w-full text-left p-3 hover:bg-gray-100 rounded" data-price="25">£25</button>
+                                        <button class="price-option w-full text-left p-3 hover:bg-gray-100 rounded" data-price="30">£30</button>
+                                        <button class="price-option w-full text-left p-3 hover:bg-gray-100 rounded" data-price="40">£40</button>
+                                    </div>
+                                </div>
+                                
+                                <button id="buyBtn1" class="w-full mt-4 bg-gold text-black py-3 px-6 rounded-lg hover:bg-darkGold transition-colors font-semibold hidden">
+                                    BUY >
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Gift Voucher £60-£100 -->
+                        <div class="text-center">
+                            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300&q=80" 
+                                 alt="Gift voucher up to £100" class="w-full h-48 object-cover rounded-lg mb-4">
+                            <h3 class="text-xl font-bold text-gray-800 mb-2">Gift vouchers up to £100</h3>
+                            <p class="text-gray-600 text-sm mb-4">Leave all the options open and send a monetary voucher. Choose an amount and buy your gift today.</p>
+                            
+                            <div class="bg-gray-100 p-4 rounded-lg mb-4">
+                                <div class="flex items-center justify-between mb-2">
+                                    <span class="font-bold text-gray-800">£60 - £100</span>
+                                </div>
+                                <div class="flex space-x-2">
+                                    <button class="amount-btn flex-1 bg-gray-200 hover:bg-gray-300 py-2 px-3 rounded text-sm" data-amount="60">£60</button>
+                                    <button class="amount-btn flex-1 bg-gray-200 hover:bg-gray-300 py-2 px-3 rounded text-sm" data-amount="80">£80</button>
+                                    <button class="amount-btn flex-1 bg-gray-200 hover:bg-gray-300 py-2 px-3 rounded text-sm" data-amount="100">£100</button>
+                                </div>
+                                <button class="buy-btn w-full mt-3 bg-gold text-black py-2 px-4 rounded hover:bg-darkGold transition-colors font-semibold hidden">
+                                    BUY >
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Gift Voucher £125-£250 -->
+                        <div class="text-center">
+                            <img src="https://images.unsplash.com/photo-1621996346565-e3dbc353d2e5?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300&q=80" 
+                                 alt="Gift vouchers £125-£250" class="w-full h-48 object-cover rounded-lg mb-4">
+                            <h3 class="text-xl font-bold text-gray-800 mb-2">Gift vouchers £125 - £250</h3>
+                            <p class="text-gray-600 text-sm mb-4">Leave all the options open and send a monetary voucher. Choose an amount and buy your gift today.</p>
+                            
+                            <div class="bg-gray-100 p-4 rounded-lg mb-4">
+                                <div class="flex items-center justify-between mb-2">
+                                    <span class="font-bold text-gray-800">£125 - £250</span>
+                                </div>
+                                <div class="flex space-x-2">
+                                    <button class="amount-btn flex-1 bg-gray-200 hover:bg-gray-300 py-2 px-3 rounded text-sm" data-amount="125">£125</button>
+                                    <button class="amount-btn flex-1 bg-gray-200 hover:bg-gray-300 py-2 px-3 rounded text-sm" data-amount="200">£200</button>
+                                    <button class="amount-btn flex-1 bg-gray-200 hover:bg-gray-300 py-2 px-3 rounded text-sm" data-amount="250">£250</button>
+                                </div>
+                                <button class="buy-btn w-full mt-3 bg-gold text-black py-2 px-4 rounded hover:bg-darkGold transition-colors font-semibold hidden">
+                                    BUY >
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Payment Info -->
+                    <div class="text-center mt-8 pt-6 border-t border-gray-200">
+                        <p class="text-gray-600 text-sm mb-2">Powered by <span class="text-blue-600 font-semibold">One Tree Software</span></p>
+                        <p class="text-gray-600 text-sm">Safe payments handled by <span class="text-blue-600 font-semibold">stripe</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black py-16">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <div class="text-gold text-2xl font-bold mb-4">SHAMJAN</div>
+                </div>
+                
+                <div>
+                    <h3 class="text-gold font-bold mb-4">SHAMJAN BROMLEY</h3>
+                    <p class="text-gray-400 text-sm">
+                        38 Chatterton Road<br>
+                        Chatterton Village<br>
+                        Bromley, Kent<br>
+                        BR2 9QN<br><br>
+                        T: 020 8460 7169
+                    </p>
+                </div>
+                
+                <div>
+                    <h3 class="text-gold font-bold mb-4">SHAMJAN WELLING</h3>
+                    <p class="text-gray-400 text-sm">
+                        8 Falconwood Parade<br>
+                        The Green<br>
+                        Welling, Kent<br>
+                        DA16 2PL<br><br>
+                        T: 020 8304 9569
+                    </p>
+                </div>
+                
+                <div>
+                    <h3 class="text-gold font-bold mb-4">SHAMJAN WESTERHAM</h3>
+                    <p class="text-gray-400 text-sm">
+                        Shamjan at the Spinning Wheel<br>
+                        Grays Road<br>
+                        Westerham, Kent<br>
+                        TN16 2HX<br><br>
+                        T: 01959 572 622
+                    </p>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0">
+                    <p class="text-gray-400 text-sm">©2024 Shamjan Group. All rights reserved.</p>
+                    <p class="text-gray-500 text-xs">Website by emerz</p>
+                </div>
+                
+                <div class="flex space-x-4 text-sm">
+                    <a href="#" class="text-gray-400 hover:text-gold transition-colors">Privacy Policy & Cookies</a>
+                    <a href="#" class="text-gray-400 hover:text-gold transition-colors">Terms and Conditions</a>
+                    <a href="#" class="text-gray-400 hover:text-gold transition-colors">Restaurant Policies</a>
+                </div>
+                
+                <div class="flex space-x-4 mt-4 md:mt-0">
+                    <a href="#" class="w-10 h-10 bg-blue-600 rounded-full flex items-center justify-center hover:bg-blue-700 transition-colors">
+                        <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="w-10 h-10 bg-pink-600 rounded-full flex items-center justify-center hover:bg-pink-700 transition-colors">
+                        <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="w-10 h-10 bg-blue-400 rounded-full flex items-center justify-center hover:bg-blue-500 transition-colors">
+                        <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="w-10 h-10 bg-red-600 rounded-full flex items-center justify-center hover:bg-red-700 transition-colors">
+                        <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Mobile menu toggle
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            
+            mobileMenuBtn.addEventListener('click', function() {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // Details toggle
+            const detailsBtn = document.getElementById('detailsBtn');
+            const detailsContent = document.getElementById('detailsContent');
+            const detailsIcon = document.getElementById('detailsIcon');
+            
+            detailsBtn.addEventListener('click', function() {
+                detailsContent.classList.toggle('hidden');
+                detailsIcon.classList.toggle('rotate-180');
+            });
+
+            // Price dropdown toggle
+            const priceBtn = document.getElementById('priceBtn');
+            const priceDropdown = document.getElementById('priceDropdown');
+            const priceIcon = document.getElementById('priceIcon');
+            const buyBtn1 = document.getElementById('buyBtn1');
+            
+            priceBtn.addEventListener('click', function() {
+                priceDropdown.classList.toggle('hidden');
+                priceIcon.classList.toggle('rotate-180');
+            });
+
+            // Price selection
+            const priceOptions = document.querySelectorAll('.price-option');
+            priceOptions.forEach(option => {
+                option.addEventListener('click', function() {
+                    const price = this.dataset.price;
+                    priceBtn.innerHTML = `
+                        <div class="flex items-center justify-between">
+                            <span class="font-semibold text-gray-800">£${price}</span>
+                            <svg class="w-5 h-5 text-gray-600 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </div>
+                    `;
+                    priceDropdown.classList.add('hidden');
+                    buyBtn1.classList.remove('hidden');
+                });
+            });
+
+            // Amount button functionality
+            const amountBtns = document.querySelectorAll('.amount-btn');
+            const buyBtns = document.querySelectorAll('.buy-btn');
+            
+            amountBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    // Remove active class from all buttons in this section
+                    const parentSection = this.closest('.bg-gray-100');
+                    const siblingBtns = parentSection.querySelectorAll('.amount-btn');
+                    siblingBtns.forEach(sibling => {
+                        sibling.classList.remove('bg-gold', 'text-black');
+                        sibling.classList.add('bg-gray-200', 'text-gray-800');
+                    });
+                    
+                    // Add active class to clicked button
+                    this.classList.remove('bg-gray-200', 'text-gray-800');
+                    this.classList.add('bg-gold', 'text-black');
+                    
+                    // Show buy button for this section
+                    const buyBtn = parentSection.querySelector('.buy-btn');
+                    buyBtn.classList.remove('hidden');
+                });
+            });
+
+            // Buy button functionality
+            buyBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    alert('Redirecting to payment gateway...');
+                    // In real implementation, this would redirect to payment processor
+                });
+            });
+
+            buyBtn1.addEventListener('click', function() {
+                alert('Redirecting to payment gateway...');
+                // In real implementation, this would redirect to payment processor
+            });
+
+            // Close mobile menu when clicking on a menu item
+            const mobileMenuLinks = mobileMenu.querySelectorAll('a');
+            mobileMenuLinks.forEach(link => {
+                link.addEventListener('click', function() {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+            
+            // Close mobile menu when clicking outside
+            document.addEventListener('click', function(event) {
+                if (!mobileMenu.contains(event.target) && !mobileMenuBtn.contains(event.target)) {
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
